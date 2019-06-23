@@ -21,7 +21,7 @@
 ###  Стиль работы тестировщика VS стиль работы программиста
 
 <p align="center">
-  <img src="https://www.screencast.com/t/y9c3xXpo2" >
+  <img src="https://content.screencast.com/users/Alyona_Hladkova/folders/Jing/media/f94b0bdb-89ff-4a7f-a492-6380082cb1aa/2019-06-23_2137.png" >
 </p>
 
 Работа тестировщика обычно связана с частыми переключениями внимания. За день тестировщик порой может выполнить не один десяток разных, не слишком связанных между собой задач.  
