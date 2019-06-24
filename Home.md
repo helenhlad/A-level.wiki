@@ -3,4 +3,4 @@
 3. [Psyhology-of-testing](https://github.com/helenhlad/A-level/wiki/3.-Psyhology-of-testing)
 4. [Test-levels](https://github.com/helenhlad/A-level/wiki/4.-Test-levels)
 5. [Test-types](https://github.com/helenhlad/A-level/wiki/5.-Test-types)
-[Homework](https://github.com/helenhlad/A-level/wiki/5.-Homework)
+6. [Homework](https://github.com/helenhlad/A-level/wiki/6.-Homework)
