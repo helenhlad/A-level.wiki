@@ -1,0 +1,8 @@
+- Software Test Design techniques
+- Equivalence Class Testing
+- Boundary Value Testing
+- Decision Table Testing
+- Pairwise Testing
+- State-Transition Testing
+- Practice 
+- Additional info
