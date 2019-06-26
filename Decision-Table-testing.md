@@ -18,7 +18,7 @@
   <img src="https://content.screencast.com/users/Alyona_Hladkova/folders/Jing/media/3558eaff-56ff-4f71-b54e-f2e183089316/2019-06-26_2349.png" >
 </p>
 
-**Трансформируем таблицу с бизнес требованиями в таблицу с тест кейсами:**
+**Трансформируем таблицу с бизнес-требованиями в таблицу с тест кейсами:**
 
 <p align="center">
   <img src="https://content.screencast.com/users/Alyona_Hladkova/folders/Jing/media/5ac8165e-c8fb-47da-92fa-ddd23ec0f519/2019-06-26_2348.png" >
