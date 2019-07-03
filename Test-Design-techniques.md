@@ -4,5 +4,3 @@
 - Decision Table Testing
 - Pairwise Testing
 - State-Transition Testing
-- Practice 
-- Additional info
