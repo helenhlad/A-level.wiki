@@ -14,3 +14,4 @@
   * [Boundary Value Analysis](https://github.com/helenhlad/A-level/wiki/Boundary-Value-Analysis)
   * [Decision Table testing](https://github.com/helenhlad/A-level/wiki/Decision-Table-testing)
   * [State transition testing](https://github.com/helenhlad/A-level/wiki/State-transition-testing)
+  * [Pairwise testing](https://github.com/helenhlad/A-level/wiki/Pairwise-testing)
