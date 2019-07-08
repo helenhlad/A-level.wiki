@@ -1,5 +1,9 @@
- Немного о ключевых ролях в проектной команде (кто такие и за что отвечают?):
- а) Stakeholder
+ Немного о ключевых ролях в проектной команде
+## **Stakeholders**
+<p align="center">
+  <img src="https://businessman.ru/static/img/a/41004/235939/24147.jpg" >
+</p>
+
  б) Project coordinator/ Project manager
  в) Bussiness Analyst
  г) Designer
