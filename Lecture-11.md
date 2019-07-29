@@ -1,14 +1,14 @@
 1. Test Process:
 
- а) Test planning & control
+  - Test planning & control
 
- б) Test analysis & design
+  - Test analysis & design
 
- в) Test Implementation & execution
+  - Test Implementation & execution
 
- г) Evaluation exit criteria & reporting
+  - Evaluation exit criteria & reporting
 
- д) Test closure activities
+  - Test closure activities
 
 2) Test Plan IEEE 829. Project and Product risks
 
